@@ -1,0 +1,1 @@
+import{eu as e}from"./model-DL7i92Ki.js";var t=e.brand.filePrefix.toLowerCase(),n=(e,n=``)=>`${t}-${e}${n}`;export{n as t};
